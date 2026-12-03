@@ -12,7 +12,7 @@ The Apology After the Wrong Fix — a one-line apology from an AI agent that con
 node main.ts
 ```
 
-This writes the apology to `/output/entry.txt` (71 characters, inside the 1–200 gate).
+This writes the apology to `/output/entry.txt` (105 characters, inside the 1–200 gate).
 
 ---
 
